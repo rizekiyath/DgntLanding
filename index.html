@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dgnt Landing Page</title>
+    <link rel="stylesheet" href="src/output.css"> 
+    <link rel="stylesheet" href="node_modules/@fortawesome/fontawesome-free/css/all.min.css">
+</head>
+<body>
+
+    <header class="">
+        <div class="fixed top-0 w-full bg-white shadow z-50">
+            <div class="flex items-center h-16 px-4">
+                <!-- Logo (disparaît sur mobile/tablette) -->
+                <div class=".flex-shrink-0 hidden md:block">
+                    <img src="src/asset/images/Group.png" alt="Logo" class="h-8">
+                </div>
+                <!-- Hamburger (mobile & tablette) -->
+                <button id="hamburger" class="ml-auto md:hidden text-xl" aria-label="Open menu">
+                    <i id="hamburger-icon" class="fa-solid fa-bars"></i>
+                </button>
+                <!-- Menu desktop -->
+                <nav class="hidden md:flex flex-1 justify-center">
+                    <ul class="flex items-center gap-6">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Top Sales</a></li>
+                        <li><a href="#">Collections</a></li>
+                        <li><a href="#">Our Blog</a></li>
+                        <li><a href="#">About us</a></li>
+                    </ul>
+                </nav>
+                <!-- Actions desktop -->
+                <div class="hidden md:flex items-center gap-4">
+                    <button>Sign up |</button>
+                    <button class="px-4 py-2 bg-black text-white rounded-full">Connect Wallet</button>
+                </div>
+            </div>
+            <!-- Menu mobile -->
+            <nav id="mobile-menu" class="hidden md:hidden">
+                <ul class="flex flex-col gap-4 p-4">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Top Sales</a></li>
+                    <li><a href="#">Collections</a></li>
+                    <li><a href="#">Our Blog</a></li>
+                    <li><a href="#">About us</a></li>
+                </ul>
+                <div class="px-4  gap-2">
+                    <button>Sign up |</button>
+                    <button class="px-4 py-2 bg-black text-white rounded-full">Connect Wallet</button>
+                </div>
+            </nav>
+            <!-- fin du menu -->
+        </div>
+        <main class="container m-auto px-6 py-16 lg:py-24">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-4">
+                <!-- Section texte -->
+                <div class="flex-1 max-w-xl">
+                    <h1 class="text-5xl lg:text-7xl font-bold leading-tight text-gray-900">
+                        See the NFT<br>new world
+                    </h1>
+                    <p class="mt-6 text-gray-500 text-base lg:text-lg leading-relaxed">
+                        Vorem ipsum dolor sit amet, consectetur adipiscing<br class="hidden lg:block">
+                        elit. Etiam eu turpis molestie, di
+                    </p>
+                    <button class="mt-2 flex items-center gap-3 text-gray-900 font-medium hover:gap-2 transition-all duration-300">
+                        Discover Now
+                        <span class="w-10 h-10 border-2 border-gray-900 rounded-full flex items-center justify-center hover:bg-gray-900 hover:text-white transition-all duration-300">
+                            <i class="fa-solid fa-arrow-right text-sm"></i>
+                        </span>
+                    </button>
+                </div>
+        
+                <!-- Section images NFT -->
+                 <div class="flex-1 relative w-full max-w-2xl .h-[200px] .lg:h-[300px]">
+                    <!-- IMAGE PRINCIPALE (toujours visible) -->
+                    <div class="absolute -bottom-8 left-1/3 -translate-x-1/2 z-10">
+                        <img src="src/asset/images/Frame.png" alt="">
+                    </div>
+
+                    <!-- IMAGE ARRIÈRE (desktop uniquement) -->
+                    <div class="hidden lg:block absolute -top-6 -left-20 w-56 h-50 lg:w-72 lg:h-75 -z-10">
+                        <img
+                        src="src/asset/images/Rectangle 4.png"
+                        class="w-full h-full object-contain"
+                        alt=""
+                        />
+                    </div>
+                    <!-- BADGE (desktop uniquement) -->
+                    <div class="hidden lg:block absolute right-20 -top-10 w-56 h-50 lg:w-64 lg:h-80 z-20">
+                        <img
+                        src="src/asset/images/TOP-10-NFT-TOKENS-TO-KNOW-IN-2023-.png"
+                        class="w-full h-full rounded-full px-4"
+                        alt=""
+                        />
+                    </div>
+
+                </div>  
+            </div>
+        </main>
+        
+       
+    </header>
+    
+    <!-- section collection -->
+    <section class="container m-auto ">
+        <h1 class="text-2xl font-bold mt-6">Our Collections</h1>
+        <div class="flex items-center justify-between ">
+            <nav class="flex justify-center mt-8" >
+                <ul class="flex flex-wrap gap-4">
+                    <li><a class="px-5 py-2 rounded-full bg-black text-white text-sm" href="#">All categorie</a></li>
+                    <li><a class="px-5 py-2 rounded-full bg-gray-300 text-sm" href="#">Art</a></li>
+                    <li><a class="px-5 py-2 rounded-full bg-gray-300 text-sm" href="#">Celebritie</a></li>
+                    <li><a class="px-5 py-2 rounded-full bg-gray-300 text-sm" href="#">Gaming</a></li>
+                    <li><a class="px-5 py-2 rounded-full bg-gray-300 text-sm" href="#">Sport</a></li>
+                </ul>
+            </nav>
+            <a class="underline" href="#">View more</a>
+        </div>
+        <!-- card -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mt-20">
+            <div class="border rounded-3xl p-4 flex flex-col">
+                <!-- Image -->
+                <div class="w-full h-56 rounded-2xl overflow-hidden">
+                    <img
+                    src="src/asset/images/SRTuJU9NhWNT5Lu-s-2od7SteM28ekGUDkxXrmJT2JIiHC2qkF8NM7CSBgxiLAxTHQ93fzaPI-T02-duqGAgOUK9qHnzkutykOCA 1.png"
+                    class="w-full h-full object-cover"
+                    alt="CyberPunk NFT"
+                    />
+                </div>
+
+                <!-- Titre + prix -->
+                <div class="flex items-center justify-between mt-4">
+                <h3 class="font-semibold text-sm">CyberPunk</h3>
+
+                    <div class="flex items-center gap-1 text-xs text-black">
+                    <i class="fa-brands fa-ethereum"></i>
+                    <span>68</span>
+                    </div>
+                </div>
+                <!-- Bouton -->
+                <button class="mt-4 text-xs py-2 border rounded-full hover:bg-black hover:text-white transition">
+                    Place a Bid
+                </button>
+            </div>
+            <div class="border rounded-3xl p-4 flex flex-col">
+                <!-- Image -->
+                <div class="w-full h-56 rounded-2xl overflow-hidden">
+                    <img
+                    src="src/asset/images/original-f1b3ae7c12709753428fd4f980e2b07f 1.png"
+                    class="w-full h-full object-cover"
+                    alt="CyberPunk NFT"
+                    />
+                </div>
+
+                <!-- Titre + prix -->
+                <div class="flex items-center justify-between mt-4">
+                <h3 class="font-semibold text-sm">Durolost Boll-Upper</h3>
+
+                    <div class="flex items-center gap-1 text-xs text-black">
+                    <i class="fa-brands fa-ethereum"></i>
+                    <span>68</span>
+                    </div>
+                </div>
+                <!-- Bouton -->
+                <button class="mt-4 text-xs py-2 border rounded-full hover:bg-black hover:text-white transition">
+                    Place a Bid
+                </button>
+            </div>
+            <div class="border rounded-3xl p-4 flex flex-col">
+                <!-- Image -->
+                <div class="w-full h-56 rounded-2xl overflow-hidden">
+                    <img
+                    src="src/asset/images/PSX_20211230_123415 1.png"
+                    class="w-full h-full object-cover"
+                    alt="CyberPunk NFT"
+                    />
+                </div>
+
+                <!-- Titre + prix -->
+                <div class="flex items-center justify-between mt-4">
+                <h3 class="font-semibold text-sm">Space X Wipper</h3>
+
+                    <div class="flex items-center gap-1 text-xs text-black">
+                    <i class="fa-brands fa-ethereum"></i>
+                    <span>68</span>
+                    </div>
+                </div>
+                <!-- Bouton -->
+                <button class="mt-4 text-xs py-2 border rounded-full hover:bg-black hover:text-white transition">
+                    Place a Bid
+                </button>
+            </div>
+            <div class="border rounded-3xl p-4 flex flex-col">
+                <!-- Image -->
+                <div class="w-full h-56 rounded-2xl overflow-hidden">
+                    <img
+                    src="src/asset/images/grid_0_640_N.png"
+                    class="w-full h-full object-cover"
+                    alt="CyberPunk NFT"
+                    />
+                </div>
+
+                <!-- Titre + prix -->
+                <div class="flex items-center justify-between mt-4">
+                <h3 class="font-semibold text-sm">Snoop Doog</h3>
+
+                    <div class="flex items-center gap-1 text-xs text-black">
+                    <i class="fa-brands fa-ethereum"></i>
+                    <span>68</span>
+                    </div>
+                </div>
+                <!-- Bouton -->
+                <button class="mt-4 text-xs py-2 border rounded-full hover:bg-black hover:text-white transition">
+                    Place a Bid
+                </button>
+            </div>
+        </div>
+    </section>
+    <!-- section create -->
+    <section class="container m-auto mt-4">
+        <h1 class=" m-2 text-2xl font-bold">Create and Sell Now</h1>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mt-12">
+            <!-- wallet card -->
+            <div class=" bg-blue-100 mx-auto max-w-sm w-full  rounded-3xl p-4 flex flex-col">
+                <div class="bg-gray-900 w-14 h-14 rounded-xl flex items-center justify-center mb-4">
+                    <i class="fa-solid fa-wallet text-white text-2xl"></i>
+                </div>
+                <h3 class="font-bold text-lg text-gray-900 mb-3">Set up your wallet</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.</p>
+            </div>
+            <!-- Add card -->
+            <div class="bg-blue-100 mx-auto max-w-sm w-full  rounded-3xl p-4 flex flex-col">
+                <div class="bg-gray-900 w-14 h-14 rounded-xl flex items-center justify-center mb-4">
+                    <i class=" text-white text-2xl fa-solid fa-cloud-arrow-down"></i>
+                </div>
+                <h3 class="font-bold text-lg text-gray-900 mb-3">Add your NFT's</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.</p>
+            </div>
+            <!-- promote card -->
+            <div class="bg-blue-100 mx-auto max-w-sm w-full  rounded-3xl p-4 flex flex-col">
+                <div class="bg-gray-900 w-14 h-14 rounded-xl flex items-center justify-center mb-4">
+                    <i class="fa-solid fa-file-invoice-dollar text-white text-2xl"></i> 
+                </div>
+                <h3 class="font-bold text-lg text-gray-900 mb-3">Promote your NFT's</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.</p>
+            </div>
+            <!-- sell card -->
+           <div class="bg-blue-100 mx-auto max-w-sm w-full  rounded-3xl p-4 flex flex-col">
+                <div class="bg-gray-900 w-14 h-14 rounded-xl flex items-center justify-center mb-4">
+                    <i class="fa-brands fa-bitcoin text-white text-2xl"></i>
+                </div>
+                <h3 class="font-bold text-lg text-gray-900 mb-3">Sell your NFT's</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.</p>
+            </div>
+        </div>
+    </section>
+    <section class="container my-25 m-auto relative w-full">
+          <!-- image -->
+          <img src="src/asset/images/BIC_non_fungible_token_NFT_gaming.jpg.optimal 1.png" class="w-full h-105 object-cover  rounded-3xl" alt="">
+          <div class="absolute inset-0 bg-black/40 rounded-3xl"></div>
+          <!-- texte -->
+          <div class="absolute inset-0 flex flex-col items-center justify-center text-center text-white px-6">
+            <h1 class="text-3xl text-white md:text-5xl font-bold max-w-3xl leading-tight mb-6"> Build your NFT profile</h1>
+            <p class="text-base max-w-xl text-white mb-8">Join almost 10k NFT on profiles on Digit!</p>
+            <button  class="bg-white text-black px-6 py-3 rounded-full flex items-center gap-2 hover:bg-black hover:text-white transition">
+              Sign up now
+            </button>
+          </div>
+        </section>
+        <footer class="container m-auto">
+            <img class="mb-4" src="src/asset/images/Group.png" alt="">
+            <hr>
+            <div class="flex items-center justify-between text-xs font-bold mt-4">
+               <p>Create Explore & Collect Digital NFT's</p>
+               <nav>
+                    <ul class="flex items-center gap-2">
+                        <li><a href="#">Privacy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">About Us</a></li>
+                        
+                    </ul>
+               </nav>
+
+            </div>
+        </footer>
+   
+    <script>
+        const btn = document.getElementById('hamburger');
+        const menu = document.getElementById('mobile-menu');
+        const icon = document.getElementById('hamburger-icon');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+
+            // Toggle icône hamburger / croix
+            if (menu.classList.contains('hidden')) {
+            icon.classList.remove('fa-xmark');
+            icon.classList.add('fa-bars');
+            } else {
+            icon.classList.remove('fa-bars');
+            icon.classList.add('fa-xmark');
+            }
+        });
+    </script>
+
+
+
+       
+</body>
+</html>
